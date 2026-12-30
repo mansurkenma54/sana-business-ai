@@ -30,3 +30,7 @@ python -m uvicorn app.main:app --port 8000
 Tests: `python -m pytest -q` and `node --test tests/salesAnalytics.test.mjs`
 
 **Stack:** Python, FastAPI, React, PostgreSQL
+
+## Team
+
+Abilmansur Arystanbay, development. [Karakat Akbayeva](https://karakat-portfolio.vercel.app), UI/UX design.
